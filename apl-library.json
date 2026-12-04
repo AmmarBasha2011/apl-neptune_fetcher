@@ -1,0 +1,20 @@
+{
+  "name": "neptune_fetcher",
+  "package": "neptune-fetcher",
+  "version": "1.0.0",
+  "title": "مكتبة neptune_fetcher — مكتبة neptune_fetcher للغة APL للغة APL",
+  "description": "مكتبة neptune_fetcher للغة APL. كلمات عربية للغة APL تلف حزمة neptune_fetcher.",
+  "entry": "neptune_fetcher_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "neptune-fetcher"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "neptune_fetcher"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-neptune_fetcher"
+}
